@@ -8,6 +8,15 @@ TGS-GapCloser uses long reads or preassembled long-read sequences to fill gaps i
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+TGS-GapCloser 1.2.1 defaults to `tgsgapcloser` for filling gaps in draft assemblies. Select a helper by name after the launcher.
+
+- **Assembly helpers** — `tgsgapcandidate`, `tgsseqsplit` and `tgsseqgen` are compiled programs.
+- **Alignment and correction** — `minimap2`, `racon`, `samtools` and `java` are available by name. Pilon 1.23 is a JAR at `/opt/tgsgapcloser/share/java/pilon.jar`.
+
+Long-read input must be FASTA. FASTQ long reads can crash the program. Use a fresh output prefix to avoid reusing restart markers.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
